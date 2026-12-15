@@ -191,5 +191,5 @@ def runn_noobs():
          print wd+" [#] Tunggu Proses Cracking\033[97;1m.........."
          print " "
 
-if __name__=='__main__':
+if __mamakDiap__=='__main__':
 	main()	
